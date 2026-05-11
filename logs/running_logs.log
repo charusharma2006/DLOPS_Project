@@ -1,0 +1,286 @@
+[2026-05-05 10:31:45,761: INFO: main: Welcome to ML Batch P logs]
+[2026-05-05 10:48:13,488: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-05 10:48:30,496: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-05 10:49:15,177: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-05 10:49:15,186: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-05 10:49:15,191: INFO: common: created directory at: artifacts]
+[2026-05-05 10:49:15,194: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-05-05 10:49:17,161: INFO: 4037744573: artifacts/data_ingestion/data.zip download! with following info: 
+Connection: close
+Content-Length: 11616915
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+Content-Type: application/zip
+ETag: "adf745abc03891fe493c3be264ec012691fe3fa21d861f35a27edbe6d86a76b1"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: E3E6:29110D:48B4A8:5A56FC:69F97ACF
+Accept-Ranges: bytes
+Date: Tue, 05 May 2026 05:19:16 GMT
+Via: 1.1 varnish
+X-Served-By: cache-del-vibw2260021-DEL
+X-Cache: HIT
+X-Cache-Hits: 0
+X-Timer: S1777958356.377072,VS0,VE252
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: f967fbc8d86ed92f32d83b94f4fffc86e02bba90
+Expires: Tue, 05 May 2026 05:24:16 GMT
+Source-Age: 0
+
+]
+[2026-05-05 10:54:41,802: INFO: main: >>>>>> Data Ingestion Stage started <<<<<<]
+[2026-05-05 10:54:41,802: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-05 10:54:41,821: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-05 10:54:41,822: INFO: common: created directory at: artifacts]
+[2026-05-05 10:54:41,824: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-05-05 10:54:41,825: INFO: data_ingestion: File already exists of size: ~ 11345 KB]
+[2026-05-05 10:54:42,673: INFO: main: >>>>>> Data Ingestion Stage completed <<<<<<
+
+x==========x]
+[2026-05-05 11:08:06,776: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-05 11:08:06,776: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-05 11:08:06,776: INFO: common: created directory at: artifacts]
+[2026-05-05 11:09:47,412: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-05 11:09:47,418: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-05 11:09:47,420: INFO: common: created directory at: artifacts]
+[2026-05-05 11:11:03,175: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-05 11:11:03,179: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-05 11:11:03,180: INFO: common: created directory at: artifacts]
+[2026-05-05 11:11:03,182: INFO: common: created directory at: artifacts/prepare_base_model]
+[2026-05-05 11:11:04,157: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-05 11:11:04,333: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-05-05 11:11:04,456: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-05 11:14:24,521: INFO: main: >>>>>> Data Ingestion Stage started <<<<<<]
+[2026-05-05 11:14:24,521: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-05 11:14:24,521: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-05 11:14:24,521: INFO: common: created directory at: artifacts]
+[2026-05-05 11:14:24,529: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-05-05 11:14:24,530: INFO: data_ingestion: File already exists of size: ~ 11345 KB]
+[2026-05-05 11:14:24,911: INFO: main: >>>>>> Data Ingestion Stage completed <<<<<<
+
+x==========x]
+[2026-05-05 11:14:24,911: INFO: main: >>>>>> Prepare Base Model started <<<<<<]
+[2026-05-05 11:14:24,927: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-05 11:14:24,927: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-05 11:14:24,927: INFO: common: created directory at: artifacts]
+[2026-05-05 11:14:24,932: INFO: common: created directory at: artifacts/prepare_base_model]
+[2026-05-05 11:14:25,398: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-05 11:14:25,661: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-05-05 11:14:25,707: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-05 11:14:25,869: INFO: main: >>>>>> Prepare Base Model completed <<<<<<
+
+x==========x]
+[2026-05-05 11:27:02,892: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-05 11:27:02,894: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-05 11:27:02,895: INFO: common: created directory at: artifacts]
+[2026-05-05 11:27:03,250: INFO: common: created directory at: artifacts\prepare_callbacks\checkpoint_dir]
+[2026-05-05 11:27:03,256: INFO: common: created directory at: artifacts\prepare_callbacks\tensorboard_log_dir]
+[2026-05-05 11:32:49,658: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-05 11:32:49,870: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-05 11:32:49,870: INFO: common: created directory at: artifacts]
+[2026-05-05 11:32:49,885: INFO: common: created directory at: artifacts\prepare_callbacks\checkpoint_dir]
+[2026-05-05 11:32:49,885: INFO: common: created directory at: artifacts\prepare_callbacks\tensorboard_log_dir]
+[2026-05-05 11:32:49,885: INFO: common: created directory at: artifacts\training]
+[2026-05-05 11:32:50,682: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-05-05 11:39:17,046: INFO: main: >>>>>> Data Ingestion Stage started <<<<<<]
+[2026-05-05 11:39:17,224: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-05 11:39:17,224: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-05 11:39:17,224: INFO: common: created directory at: artifacts]
+[2026-05-05 11:39:17,224: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-05-05 11:39:17,224: INFO: data_ingestion: File already exists of size: ~ 11345 KB]
+[2026-05-05 11:39:18,943: INFO: main: >>>>>> Data Ingestion Stage completed <<<<<<
+
+x==========x]
+[2026-05-05 11:39:18,943: INFO: main: >>>>>> Prepare Base Model started <<<<<<]
+[2026-05-05 11:39:18,943: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-05 11:39:18,943: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-05 11:39:18,943: INFO: common: created directory at: artifacts]
+[2026-05-05 11:39:18,955: INFO: common: created directory at: artifacts/prepare_base_model]
+[2026-05-05 11:39:20,401: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-05 11:39:20,805: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-05-05 11:39:20,861: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-05 11:39:37,355: INFO: main: >>>>>> Prepare Base Model completed <<<<<<
+
+x==========x]
+[2026-05-05 11:39:37,355: INFO: main: >>>>>> Training started <<<<<<]
+[2026-05-05 11:39:37,372: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-05 11:39:37,379: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-05 11:39:37,385: INFO: common: created directory at: artifacts]
+[2026-05-05 11:39:37,388: INFO: common: created directory at: artifacts\prepare_callbacks\checkpoint_dir]
+[2026-05-05 11:39:37,388: INFO: common: created directory at: artifacts\prepare_callbacks\tensorboard_log_dir]
+[2026-05-05 11:39:37,398: INFO: common: created directory at: artifacts\training]
+[2026-05-05 11:39:42,614: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2026-05-07 10:27:46,225: INFO: main: >>>>>> Data Ingestion Stage started <<<<<<]
+[2026-05-07 10:27:46,256: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-07 10:27:46,275: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-07 10:27:46,277: INFO: common: created directory at: artifacts]
+[2026-05-07 10:27:46,278: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-05-07 10:27:46,279: INFO: data_ingestion: File already exists of size: ~ 11345 KB]
+[2026-05-07 10:27:47,460: INFO: main: >>>>>> Data Ingestion Stage completed <<<<<<
+
+x==========x]
+[2026-05-07 10:27:47,461: INFO: main: >>>>>> Prepare Base Model started <<<<<<]
+[2026-05-07 10:27:47,468: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-07 10:27:47,472: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-07 10:27:47,474: INFO: common: created directory at: artifacts]
+[2026-05-07 10:27:47,475: INFO: common: created directory at: artifacts/prepare_base_model]
+[2026-05-07 10:27:49,228: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-07 10:27:49,522: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-05-07 10:27:49,595: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-07 10:27:49,860: INFO: main: >>>>>> Prepare Base Model completed <<<<<<
+
+x==========x]
+[2026-05-07 10:27:49,860: INFO: main: >>>>>> Training started <<<<<<]
+[2026-05-07 10:27:49,865: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-07 10:27:49,869: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-07 10:27:49,870: INFO: common: created directory at: artifacts]
+[2026-05-07 10:27:49,872: INFO: common: created directory at: artifacts\prepare_callbacks\checkpoint_dir]
+[2026-05-07 10:27:49,873: INFO: common: created directory at: artifacts\prepare_callbacks\tensorboard_log_dir]
+[2026-05-07 10:27:49,875: INFO: common: created directory at: artifacts\training]
+[2026-05-07 10:27:50,317: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2026-05-07 10:28:17,112: ERROR: main: TensorBoard is not installed, missing implementation for tf.summary.scalar]
+Traceback (most recent call last):
+  File "C:\DLOPS_WORK\main.py", line 38, in <module>
+    model_trainer.main()
+  File "C:\DLOPS_WORK\src\cnnClassifier\pipeline\stage_03_training.py", line 25, in main
+    training.train(
+  File "C:\DLOPS_WORK\src\cnnClassifier\components\training.py", line 77, in train
+    self.model.fit(
+  File "C:\DLOPS_WORK\.venv\Lib\site-packages\keras\src\utils\traceback_utils.py", line 122, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "C:\DLOPS_WORK\.venv\Lib\site-packages\tensorflow\python\summary\tb_summary.py", line 298, in scalar
+    raise TBNotInstalledError("tf.summary.scalar") from exc
+tensorflow.python.summary.tb_summary.TBNotInstalledError: TensorBoard is not installed, missing implementation for tf.summary.scalar
+[2026-05-07 10:32:19,954: INFO: main: >>>>>> Data Ingestion Stage started <<<<<<]
+[2026-05-07 10:32:19,961: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-07 10:32:19,966: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-07 10:32:19,968: INFO: common: created directory at: artifacts]
+[2026-05-07 10:32:19,969: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-05-07 10:32:19,970: INFO: data_ingestion: File already exists of size: ~ 11345 KB]
+[2026-05-07 10:32:20,702: INFO: main: >>>>>> Data Ingestion Stage completed <<<<<<
+
+x==========x]
+[2026-05-07 10:32:20,702: INFO: main: >>>>>> Prepare Base Model started <<<<<<]
+[2026-05-07 10:32:20,709: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-07 10:32:20,714: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-07 10:32:20,716: INFO: common: created directory at: artifacts]
+[2026-05-07 10:32:20,718: INFO: common: created directory at: artifacts/prepare_base_model]
+[2026-05-07 10:32:21,572: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-07 10:32:21,860: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-05-07 10:32:21,938: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-07 10:32:22,180: INFO: main: >>>>>> Prepare Base Model completed <<<<<<
+
+x==========x]
+[2026-05-07 10:32:22,181: INFO: main: >>>>>> Training started <<<<<<]
+[2026-05-07 10:32:22,189: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-07 10:32:22,195: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-07 10:32:22,197: INFO: common: created directory at: artifacts]
+[2026-05-07 10:32:22,198: INFO: common: created directory at: artifacts\prepare_callbacks\checkpoint_dir]
+[2026-05-07 10:32:22,200: INFO: common: created directory at: artifacts\prepare_callbacks\tensorboard_log_dir]
+[2026-05-07 10:32:22,202: INFO: common: created directory at: artifacts\training]
+[2026-05-07 10:32:22,596: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2026-05-07 10:38:19,868: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-07 10:38:20,089: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-07 10:38:20,266: INFO: main: >>>>>> Training completed <<<<<<
+
+x==========x]
+[2026-05-07 10:48:07,472: INFO: main: >>>>>> Data Ingestion Stage started <<<<<<]
+[2026-05-07 10:48:07,481: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-07 10:48:07,485: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-07 10:48:07,487: INFO: common: created directory at: artifacts]
+[2026-05-07 10:48:07,489: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-05-07 10:48:07,490: INFO: data_ingestion: File already exists of size: ~ 11345 KB]
+[2026-05-07 10:48:08,138: INFO: main: >>>>>> Data Ingestion Stage completed <<<<<<
+
+x==========x]
+[2026-05-07 10:48:08,138: INFO: main: >>>>>> Prepare Base Model started <<<<<<]
+[2026-05-07 10:48:08,145: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-07 10:48:08,150: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-07 10:48:08,151: INFO: common: created directory at: artifacts]
+[2026-05-07 10:48:08,153: INFO: common: created directory at: artifacts/prepare_base_model]
+[2026-05-07 10:48:09,957: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-07 10:48:10,261: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-05-07 10:48:10,329: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-07 10:48:10,523: INFO: main: >>>>>> Prepare Base Model completed <<<<<<
+
+x==========x]
+[2026-05-07 10:48:10,524: INFO: main: >>>>>> Training started <<<<<<]
+[2026-05-07 10:48:10,528: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-07 10:48:10,533: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-07 10:48:10,534: INFO: common: created directory at: artifacts]
+[2026-05-07 10:48:10,536: INFO: common: created directory at: artifacts\prepare_callbacks\checkpoint_dir]
+[2026-05-07 10:48:10,537: INFO: common: created directory at: artifacts\prepare_callbacks\tensorboard_log_dir]
+[2026-05-07 10:48:10,539: INFO: common: created directory at: artifacts\training]
+[2026-05-07 10:48:11,046: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2026-05-07 10:53:18,469: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-07 10:53:18,693: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-07 10:53:18,875: INFO: main: >>>>>> Training completed <<<<<<
+
+x==========x]
+[2026-05-07 10:53:18,876: INFO: main: >>>>>> Evaluation started <<<<<<]
+[2026-05-07 10:53:18,880: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-07 10:53:18,885: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-07 10:53:18,886: INFO: common: created directory at: artifacts]
+[2026-05-07 10:53:19,263: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2026-05-07 10:53:46,086: INFO: common: json file saved at: scores.json]
+[2026-05-07 10:53:46,087: INFO: main: >>>>>> Evaluation completed <<<<<<
+
+x==========x]
+[2026-05-07 10:57:18,171: INFO: stage_01_data_ingestion: >>>> stage Data Ingestion stage started >>>>>]
+[2026-05-07 10:57:18,179: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-07 10:57:18,187: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-07 10:57:18,190: INFO: common: created directory at: artifacts]
+[2026-05-07 10:57:18,194: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-05-07 10:57:18,195: INFO: data_ingestion: File already exists of size: ~ 11345 KB]
+[2026-05-07 10:57:19,107: INFO: stage_01_data_ingestion: >>> stage Data Ingestion stage completed >>>>>
+
+ x======x]
+[2026-05-07 10:57:41,314: INFO: stage_02_prepare_base_model: *******************]
+[2026-05-07 10:57:41,315: INFO: stage_02_prepare_base_model: >>>>>> stage Prepare base model started <<<<<<]
+[2026-05-07 10:57:41,320: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-07 10:57:41,324: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-07 10:57:41,325: INFO: common: created directory at: artifacts]
+[2026-05-07 10:57:41,327: INFO: common: created directory at: artifacts/prepare_base_model]
+[2026-05-07 10:57:42,116: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-07 10:57:42,350: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-05-07 10:57:42,421: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-07 10:57:42,618: INFO: stage_02_prepare_base_model: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2026-05-07 10:57:58,267: INFO: stage_03_training: *******************]
+[2026-05-07 10:57:58,268: INFO: stage_03_training: >>>>>> stage Training started <<<<<<]
+[2026-05-07 10:57:58,271: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-07 10:57:58,276: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-07 10:57:58,277: INFO: common: created directory at: artifacts]
+[2026-05-07 10:57:58,279: INFO: common: created directory at: artifacts\prepare_callbacks\checkpoint_dir]
+[2026-05-07 10:57:58,280: INFO: common: created directory at: artifacts\prepare_callbacks\tensorboard_log_dir]
+[2026-05-07 10:57:58,281: INFO: common: created directory at: artifacts\training]
+[2026-05-07 10:57:58,852: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-05-07 10:57:58,860: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2026-05-07 11:03:42,923: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-07 11:03:43,178: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-05-07 11:03:43,358: INFO: stage_03_training: >>>>>> stage Training completed <<<<<<
+
+x==========x]
+[2026-05-07 11:03:59,130: INFO: stage_04_evaluation: *******************]
+[2026-05-07 11:03:59,130: INFO: stage_04_evaluation: >>>>>> stage Evaluation stage started <<<<<<]
+[2026-05-07 11:03:59,138: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-07 11:03:59,142: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-07 11:03:59,144: INFO: common: created directory at: artifacts]
+[2026-05-07 11:03:59,777: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-05-07 11:03:59,785: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2026-05-07 11:04:28,563: INFO: common: json file saved at: scores.json]
+[2026-05-07 11:04:28,563: INFO: stage_04_evaluation: >>>>>> stage Evaluation stage completed <<<<<<
+
+x==========x]
+[2026-05-08 11:02:24,772: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.1.75:8080]
+[2026-05-08 11:02:24,777: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2026-05-08 11:02:41,791: INFO: _internal: 192.168.1.75 - - [08/May/2026 11:02:41] "GET / HTTP/1.1" 200 -]
+[2026-05-08 11:02:42,305: INFO: _internal: 192.168.1.75 - - [08/May/2026 11:02:42] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -]
